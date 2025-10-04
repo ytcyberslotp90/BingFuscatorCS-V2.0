@@ -13,7 +13,7 @@
 # How to Debfuscate:
 - Step 1: Open BingFuscatorCSV2.0.exe
 - Step 2: Go to `Deobfuscate (Prefix method)`, Click Enter on your KeyBoard.
-- Step 3: Enter the path of your Obfuscated Batch File (e.g: C:\Users\<Your_Username>\Desktop\Test.bat), Click Enter on your KeyBoard.
+- Step 3: Enter the path of your Obfuscated Batch File (e.g: C:\Users\Your_Username\Desktop\Test.bat), Click Enter on your KeyBoard.
 - Step 4: Your Batch file is Debfuscated!
 ---
 # Links:
