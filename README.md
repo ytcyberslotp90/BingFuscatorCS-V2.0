@@ -29,5 +29,9 @@ https://github.com/ytcyberslotp90
 #
 Official Website:
 ```Link
-https://ytcyberslotp90.github.io/Cyber-Slot-Official-Website/
+https://csp90.pages.dev
+```
+Cyber Slot App Store:
+```Link
+https://apps-csp90.pages.dev
 ```
